@@ -1,13 +1,13 @@
 import 'package:flutter_run_tracker_app/views/add_run_ui.dart';
 import 'package:material_ui/material_ui.dart';
- 
+
 class ShowAllRunUi extends StatefulWidget {
   const ShowAllRunUi({super.key});
- 
+
   @override
   State<ShowAllRunUi> createState() => _ShowAllRunUiState();
 }
- 
+
 class _ShowAllRunUiState extends State<ShowAllRunUi> {
   @override
   Widget build(BuildContext context) {
@@ -44,7 +44,7 @@ class _ShowAllRunUiState extends State<ShowAllRunUi> {
         children: [
           SizedBox(height: 16),
           Image.asset(
-            'assets/images/logo.png',
+            'assets/icon/run.png',
             width: MediaQuery.of(context).size.width * 0.4,
             height: MediaQuery.of(context).size.width * 0.4,
             fit: BoxFit.cover,
@@ -62,5 +62,3 @@ class _ShowAllRunUiState extends State<ShowAllRunUi> {
     );
   }
 }
- 
- 
